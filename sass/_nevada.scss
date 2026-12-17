@@ -21,36 +21,7 @@
 
 .section {
 
-  // bg_drum.JPG
-  // bg_sign.jpg
-  // bg_speak_low.jpg
-  // bg_tibet.JPG
-  // bg_vinyl.jpg
-
-  // &.waves {
-  //   background-image: url('../img/bg_waves.jpg');
-  // }
-
-  &.speaklow {
-    background-image: url('../img/bg_speak_low.jpg');
-  }
-  
-  &.drum {
-    background-image: url('../img/bg_drum.JPG');
-  }
-  
-  &.sign {
-    background-image: url('../img/bg_sign.jpg');
-  }
-  
-  &.tibet {
-    background-image: url('../img/bg_tibet.JPG');
-  }
-  
-  &.vinyl {
-    background-image: url('../img/bg_vinyl.jpg');
-  }
-  
+  background-image: url('../img/waves-bw.jpg');
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center center;
@@ -90,7 +61,7 @@
   transition: all 2s ease 2s;
 
   .fade & {
-    background-color: rgba($black, 0.65);
+    background-color: rgba($black, 0.85);
   }
 
   height: 100%;
@@ -106,39 +77,38 @@
 
   .service-wrap {
     position: relative;
+    background-color: red;
   }
 
   .services {
     position: absolute;
     transition: transform 0.35s;
-    z-index: 1000;
 
+    &.top {
+      top: 2%;
+      transform: translate3d(0,20px,0);
 
-    // &.top {
-    //   top: 2%;
-    //   transform: translate3d(0,20px,0);
+      &:hover {
+        transform: translate3d(0,0px,0);
+      }
+    }
 
-    //   &:hover {
-    //     transform: translate3d(0,0px,0);
-    //   }
-    // }
+    &.bottom {
+      bottom: 2%;
+      transform: translate3d(0,-20px,0);
 
-    // &.bottom {
-    //   bottom: 2%;
-    //   transform: translate3d(0,-20px,0);
+      &:hover {
+        transform: translate3d(0,0px,0);
+      }
+    }
 
-    //   &:hover {
-    //     transform: translate3d(0,0px,0);
-    //   }
-    // }
+    &.right {
+      right: 3%;
+    }
 
-    // &.right {
-    //   right: 3%;
-    // }
-
-    // &.left {
-    //   left: 3%;
-    // }
+    &.left {
+      left: 3%;
+    }
   }
 }
 
@@ -147,6 +117,7 @@
   padding: 0;
   width: 100%;
   text-align: center;
+  z-index: 1000;
 
   a {
 
@@ -154,20 +125,14 @@
       font-family: $iceland;
       color: rgba($blue, 0);
       text-decoration: none;
-      font-size: 1.5rem;
+      font-size: 1em;
       padding: 0.2em 0.5em;
       display: block;
-      transition: all 2s ease 3s;
+      transition: all 4s ease 4s;
 
       .fade & {
-        // color: rgba($blue, 0.7);
-        color: #FFFFFF;
+        color: rgba($blue, 0.7);
       }
-    }
-
-    &:hover {
-      text-shadow: #f00 1px -1px 0px;
-      transition: all .2s ease .3s;
     }
 
     em {
@@ -179,9 +144,8 @@
 
       .fade & {
         .touch & {
-          transition: all 2s ease 3s;
-          // color: rgba($blue, .6);
-          color: #FFFFFF;
+          transition: all 4s ease 5s;
+          color: rgba($blue, .6);
         }
       }
     }
@@ -201,14 +165,9 @@
 
   &.inline-list {
     // for testing different nav layouts
-    // display: none;
+    display: none;
     position: absolute;
-    top: 1.5rem;
-    display: flex;
-    align-items:center;
-    justify-content: space-evenly;
-
-    ul, li {list-style-type: none;}
+    bottom: 0;
 
     a {
       span {
@@ -218,18 +177,7 @@
   }
 
   .items {
-    // margin: 1rem 1.5rem;
-    text-transform: uppercase;
     display: inline-block;
-
-    // .active {
-    //   color: rgba(#FFF, .5);
-
-    //   &:hover {
-    //     transition: none;
-    //     text-shadow: none;
-    //   }
-    // }
   }
 }
 
@@ -249,13 +197,11 @@
 
     g {
       line, path, circle {
-        // stroke: $blue;
-        stroke: #FFFFFF;
-        transition: all 4s ease 2s;
+        stroke: $blue;
+        transition: all 4s ease 4s;
 
         .fade & {
-          // stroke: lighten($blue, 10%);
-          stroke: #FFFFFF;
+          stroke: lighten($blue, 10%);
         }
       }
     }
@@ -263,34 +209,6 @@
     .fade & {
       opacity: 1;
       width: 80%;
-    }
-  }
-}
-
-
-.bio {
-  background-color: rgba($white, .1);
-  max-width: 80%;
-  margin: 0 auto;
-  text-align: left;
-  font-family: $iceland;
-  max-height: 50vh;
-  overflow-y: scroll;
-  border: 1px solid #ffffff30;
-  padding: 2rem;
-  opacity: 0;
-  transition: all 2.5s ease 3s;
-
-  .fade & {
-    opacity: 1;
-  }
-
-  p {
-    font-size: 1.2rem;
-    &:first-of-type {
-      margin-top: 0;
-      font-size: 2rem;
-      line-height: 96%;
     }
   }
 }

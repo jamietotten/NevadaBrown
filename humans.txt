@@ -3,11 +3,11 @@
 
 # TEAM
 
-    <name> -- <role> -- <twitter>
+    Jamie Totten -- EVERYTHING
 
 # THANKS
 
-    <name>
+    Jamie Totten
 
 # TECHNOLOGY COLOPHON
 
